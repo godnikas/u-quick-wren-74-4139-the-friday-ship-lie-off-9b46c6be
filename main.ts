@@ -2,6 +2,8 @@
 // One line, 140 characters or fewer: the most convincing lie a developer
 // tells themselves right before shipping on a Friday.
 // This program writes that line to /output/entry.txt.
+// Coordinator revision: the lie works because it outsources the incident —
+// Saturday nobody reads alerts, Monday it belongs to someone else.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
